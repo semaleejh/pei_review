@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<!-- Required meta tags-->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<!-- Title Page-->
+	<title>PEI</title>
+
+	<!-- CSS -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+	<link href="/pei_review/assets/css/review.css?v2508" rel="stylesheet" media="all">
+</head>
+<body>
+<header>
+	<a href="index.html" class="logo">
+		<img src="/pei_review/assets/images/consulting_logo.svg" alt="" />
+	</a>
+	<div class="gnb">
+		<button type="button" class="btn alt" onclick="location.href='index.html'">병원 리뷰</button>
+	</div>
+	<button class="btn alt filter" type="button" data-bs-toggle="offcanvas" data-bs-target="#filterBox" aria-controls="filterBox">
+		<img src="assets/images/indent.svg" alt="" />
+	</button>
+</header>
+
+<article>
+	<div class="content">
+		<div class="search">
+			<div class="selected">
+				<i class="tag"></i>
+				<h5>BS가나다(6)</h5>
+				<button type="button" class="close" onclick="location.href='index.html'"></button><!--선택취소-->
+			</div>
+		</div>
+		<div class="sorting">
+			<button type="button" id="sortBtn" class="btn alt align">최근 리뷰순 ↓</button>
+		</div>
+		<div class="review_wrap">
+			<div class="item">
+				<div class="hospital c_pointer" onclick="location.href='hospital.html'">
+					<figure></figure>
+					<div class="hosp_info">
+						<h5 class="cut">BS더바디성형외과의원</h5>
+						<p>한의원<span></span>27개 리뷰</p>
+					</div>
+				</div>
+				<div class="con">
+					<div class="info">
+						<figure></figure>
+						<div class="userinfo">
+							<p>2025-08-01</p>
+							<p>여성/30대</p>
+							<p>시술 관련</p>
+						</div>
+					</div>
+					<div class="review">
+						<h5>"주변에도 추천할 의향이 아주 가득합니다. 진료를 잘하는 병원은 많지만 보통 예약 고객이 많을 경우 대기시간이 너무 길어져서 불편한 경우가 많았는데 시술 결과가 너무 만족스러워요."</h5>
+						<div class="desc">
+							<ul class="tags">
+								<li onclick="location.href='keyword.html'">성형외과</li>
+								<li onclick="location.href='keyword.html'">경기도</li>
+								<li onclick="location.href='keyword.html'">의정부</li>
+								<li onclick="location.href='keyword.html'">시술</li>
+								<li onclick="location.href='keyword.html'">결과</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="item">
+				<div class="hospital c_pointer" onclick="location.href='hospital.html'">
+					<figure></figure>
+					<div class="hosp_info">
+						<h5 class="cut">ㅇㅇ한의원</h5>
+						<p>한의원<span></span>27개 리뷰</p>
+					</div>
+				</div>
+				<div class="con">
+					<div class="info">
+						<figure></figure>
+						<div class="userinfo">
+							<p>2025-08-01</p>
+							<p>여성/40대</p>
+							<p>의료진 관련</p>
+						</div>
+					</div>
+					<div class="review">
+						<h5>"ㅇㅇㅇ원장님께 진료를 보았는데 너무 자세하게 설명해주셔서 신뢰가 갔어요. 주변에 한방 병원 진료가 필요한 지인이 있으면 꼭 추천해주고 싶어요."</h5>
+						<div class="desc">
+							<ul class="tags">
+								<li onclick="location.href='keyword.html'">추나</li>
+								<li onclick="location.href='keyword.html'">교통사고</li>
+								<li onclick="location.href='keyword.html'">추천</li>
+								<li onclick="location.href='keyword.html'">성북구</li>
+								<li onclick="location.href='keyword.html'">한의원</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="item">
+				<div class="hospital c_pointer" onclick="location.href='hospital.html'">
+					<figure></figure>
+					<div class="hosp_info">
+						<h5 class="cut">진플란트 치과의원</h5>
+						<p>치과의원<span></span>27개 리뷰</p>
+					</div>
+				</div>
+				<div class="con">
+					<div class="info">
+						<figure></figure>
+						<div class="userinfo">
+							<p>2025-08-01</p>
+							<p>남성/40대</p>
+							<p>대기시간 관련</p>
+						</div>
+					</div>
+					<div class="review">
+						<h5>"진료를 잘하는 병원은 많지만 보통 예약 고객이 많을 경우 대기시간이 너무 길어져서 불편한 경우가 많았는데 진플란트의원은 대기 예상시간 안내, 대기 지연 설명, 대기 시 양해 멘트 등 대기가 길어져도 불편하지 않게 관리를 잘 해주는 것 같아요."</h5>
+						<div class="desc">
+							<ul class="tags">
+								<li onclick="location.href='keyword.html'">임플란트</li>
+								<li onclick="location.href='keyword.html'">경기도</li>
+								<li onclick="location.href='keyword.html'">의정부</li>
+								<li onclick="location.href='keyword.html'">대기</li>
+								<li onclick="location.href='keyword.html'">대기시간</li>
+								<li onclick="location.href='keyword.html'">예약</li>
+								<li onclick="location.href='keyword.html'">치과</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="item">
+				<div class="hospital c_pointer" onclick="location.href='hospital.html'">
+					<figure></figure>
+					<div class="hosp_info">
+						<h5 class="cut">ㅇㅇ한의원</h5>
+						<p>한의원<span></span>27개 리뷰</p>
+					</div>
+				</div>
+				<div class="con">
+					<div class="info">
+						<figure></figure>
+						<div class="userinfo">
+							<p>2025-08-01</p>
+							<p>여성/20대</p>
+							<p>시술 관련</p>
+						</div>
+					</div>
+					<div class="review">
+						<h5>"주변에도 추천할 의향이 아주 가득합니다. 진료를 잘하는 병원은 많지만 보통 예약 고객이 많을 경우 대기시간이 너무 길어져서 불편한 경우가 많았는데 시술 결과가 너무 만족스러워요."</h5>
+						<div class="desc">
+							<ul class="tags">
+								<li onclick="location.href='keyword.html'">성형외과</li>
+								<li onclick="location.href='keyword.html'">경기도</li>
+								<li onclick="location.href='keyword.html'">의정부</li>
+								<li onclick="location.href='keyword.html'">시술</li>
+								<li onclick="location.href='keyword.html'">결과</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="item">
+				<div class="hospital c_pointer" onclick="location.href='hospital.html'">
+					<figure></figure>
+					<div class="hosp_info">
+						<h5 class="cut">BS더바디성형외과의원</h5>
+						<p>성형외과의원<span></span>47개 리뷰</p>
+					</div>
+				</div>
+				<div class="con">
+					<div class="info">
+						<figure></figure>
+						<div class="userinfo">
+							<p>2025-08-01</p>
+							<p>여성/20대</p>
+							<p>시술 관련</p>
+						</div>
+					</div>
+					<div class="review">
+						<h5>"시술 결과가 너무 만족스러워요. 주변에도 추천할 의향이 아주 가득합니다."</h5>
+						<div class="desc">
+							<ul class="tags">
+								<li onclick="location.href='keyword.html'">성형외과</li>
+								<li onclick="location.href='keyword.html'">경기도</li>
+								<li onclick="location.href='keyword.html'">의정부</li>
+								<li onclick="location.href='keyword.html'">시술</li>
+								<li onclick="location.href='keyword.html'">결과</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav class="flex f_center mt30">
+			<ul class="pagination">
+				<li class="page-item disabled">
+					<a class="page-link"><img src="assets/images/chevron-left.svg" alt="" /></a>
+				</li>
+				<li class="page-item"><a class="page-link" href="#">1</a></li>
+				<li class="page-item active" aria-current="page">
+					<a class="page-link" href="#">2</a>
+				</li>
+				<li class="page-item"><a class="page-link" href="#">3</a></li>
+				<li class="page-item">
+					<a class="page-link" href="#"><img src="assets/images/chevron-right.svg" alt="" /></a>
+				</li>
+			</ul>
+		</nav>
+	</div>
+	<div class="offcanvas offcanvas-end side" tabindex="-1" id="filterBox" aria-labelledby="filterBoxLabel">
+		<div class="offcanvas-header">
+			<div class="request">
+				<a href="https://mypei.co.kr/apply" target="_blank">
+					우리 병원 이용 고객<br/>
+					리뷰 받으러 가기 →
+				</a>
+			</div>
+			<button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+		</div>
+		<div class="offcanvas-body">
+			<div class="filter">
+				<h5>진료 계열</h5>
+				<label class="all">
+					<input type="checkbox" id="chkAllSeries">
+					<span class="title">전체</span>
+				</label>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="MG">
+						<span class="title">내과</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="MG" class="panel" aria-label="내과">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="내과" value="건강검진센터 "/><span>건강검진센터</span></label>
+						<label class="option"><input type="checkbox" name="내과" value="내과 "/><span>내과</span></label>
+						<label class="option"><input type="checkbox" name="내과" value="소화기전문 "/><span>소화기전문</span></label>
+						<label class="option"><input type="checkbox" name="내과" value="신장/내분비 "/><span>신장/내분비</span></label>
+						<label class="option"><input type="checkbox" name="내과" value="영상의학과 "/><span>영상의학과</span></label>
+						<label class="option"><input type="checkbox" name="내과" value="호흡기전문 "/><span>호흡기전문</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="Beauty">
+						<span class="title">미용</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="Beauty" class="panel" aria-label="미용">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="미용" value="쁘띠" /><span>쁘띠</span></label>
+						<label class="option"><input type="checkbox" name="미용" value="성형" /><span>성형</span></label>
+						<label class="option"><input type="checkbox" name="미용" value="피부" /><span>피부</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="UR">
+						<span class="title">비뇨</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="UR" class="panel" aria-label="비뇨">
+						<label class="option is-all none">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="비뇨" value="비뇨의학과" /><span>비뇨의학과</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="PD">
+						<span class="title">소아</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="PD" class="panel" aria-label="소아">
+						<label class="option is-all none">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="소아" value="소아청소년과" /><span>소아청소년과</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="Neuro">
+						<span class="title">신경</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="Neuro" class="panel" aria-label="신경">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="신경" value="신경과" /><span>신경과</span></label>
+						<label class="option"><input type="checkbox" name="신경" value="신경외과" /><span>신경외과</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="EY">
+						<span class="title">안과</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="EY" class="panel" aria-label="안과">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="안과" value="라섹,라식-수술전문" /><span>라섹,라식-수술전문</span></label>
+						<label class="option"><input type="checkbox" name="안과" value="일반안질환" /><span>일반안질환</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="OBGY">
+						<span class="title">여성</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="OBGY" class="panel" aria-label="여성">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="여성" value="난임" /><span>난임</span></label>
+						<label class="option"><input type="checkbox" name="여성" value="분만" /><span>분만</span></label>
+						<label class="option"><input type="checkbox" name="여성" value="여성성형" /><span>여성성형</span></label>
+						<label class="option"><input type="checkbox" name="여성" value="자궁질환 비수술 전문" /><span>자궁질환 비수술 전문</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="GS">
+						<span class="title">외과</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="GS" class="panel" aria-label="외과">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="외과" value="외과" /><span>외과</span></label>
+						<label class="option"><input type="checkbox" name="외과" value="흉부외과" /><span>흉부외과</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="ENT">
+						<span class="title">이비인후과</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="ENT" class="panel" aria-label="이비인후과">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="이비인후과" value="수술전문" /><span>수술전문</span></label>
+						<label class="option"><input type="checkbox" name="이비인후과" value="일반진료" /><span>일반진료</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="OS">
+						<span class="title">정형</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="OS" class="panel" aria-label="정형">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="정형" value="관절" /><span>관절</span></label>
+						<label class="option"><input type="checkbox" name="정형" value="일반정형" /><span>일반정형</span></label>
+						<label class="option"><input type="checkbox" name="정형" value="척추" /><span>척추</span></label>
+						<label class="option"><input type="checkbox" name="정형" value="통증/재활" /><span>통증/재활</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="DS">
+						<span class="title">치과</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="DS" class="panel" aria-label="치과">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="치과" value="교정전문" /><span>교정전문</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="구강내과" /><span>구강내과</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="구강악안면외과" /><span>구강악안면외과</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="보철전문" /><span>보철전문</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="사랑니발치" /><span>사랑니발치</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="소아전문" /><span>소아전문</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="수술치료" /><span>수술치료</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="신경치료" /><span>신경치료</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="악교정전문" /><span>악교정 전문</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="영상치의학과" /><span>영상치의학과</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="일반치과" /><span>일반치과</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="임플란트전문" /><span>임플란트 전문</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="잇몸치료" /><span>잇몸치료</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="충치치료" /><span>충치치료</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="치과보존과" /><span>치과보존과</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="치주과" /><span>치주과</span></label>
+						<label class="option"><input type="checkbox" name="치과" value="턱수술 전문" /><span>턱수술 전문</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="KOREA">
+						<span class="title">한의원</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="KOREA" class="panel" aria-label="한의원">
+						<label class="option is-all">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="한의원" value="비만" /><span>비만</span></label>
+						<label class="option"><input type="checkbox" name="한의원" value="일반한방진료" /><span>일반한방진료</span></label>
+						<label class="option"><input type="checkbox" name="한의원" value="자보" /><span>자보</span></label>
+						<label class="option"><input type="checkbox" name="한의원" value="추나" /><span>추나</span></label>
+						<label class="option"><input type="checkbox" name="한의원" value="피부" /><span>피부</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="BURN">
+						<span class="title">화상</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="BURN" class="panel" aria-label="화상">
+						<label class="option is-all none">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="화상" value="화상전문" /><span>화상전문</span></label>
+					</div>
+				</div>
+				<div class="subjects">
+					<button type="button" class="header" aria-expanded="false" aria-controls="ETC">
+						<span class="title">기타</span>
+						<span class="count" aria-hidden="true">0</span>
+					</button>
+					<div id="ETC" class="panel" aria-label="기타">
+						<label class="option is-all none">
+							<input type="checkbox" class="chk-subjects-all" />
+							<span>전체</span>
+						</label>
+						<label class="option"><input type="checkbox" name="기타" value="기타" /><span>기타</span></label>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</article>
+
+<footer>
+	<div class="inner">
+		<div class="company">
+			<h5>(주)SEMA</h5>
+			<p>서울시 서초구 강남대로 241, 17F<span>/</span>대구시 수성구 알파시티1로41길 11, 태왕알파시티수성 622호</p>
+			<p>대표이사 : 우기윤, 박대호<span>/</span>사업자등록번호 : 504-81-75453</p>
+			<p>[고객센터] 070-5030-0149<span>/</span>[팩스] 0505-070-5118<span>/</span>[메일] bgseo@semacg.com</p>
+			<p class="copyright">Copyrights ⓒ SEMA All Rights Reserved.</p>
+		</div>
+		<div class="info">
+			<p>
+				본 사이트에 게시된 리뷰는 (주)SEMA에서 자체적으로 수집한 설문 응답을 기반으로 자발적으로 참여한 고객의 의견을 익명으로 정리한 콘텐츠입니다.<br/>
+				모든 콘텐츠는 저작권법에 따라 보호되며, 무단 복제ㆍ수정ㆍ상업적 이용을 금합니다.
+			</p>
+			<button type="button" class="btn line privacy" data-bs-toggle="modal" data-bs-target="#privacyModal">개인정보처리방침</button>
+		</div>
+	</div>
+</footer>
+
+<!-- 개인정보처리방침 모달 -->
+<div class="modal fade" id="privacyModal" aria-labelledby="privacyModalLabel" aria-hidden="true" tabindex="-1">
+	<div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h1 class="modal-title" id="privacyModalLabel">PEI 개인정보취급방침</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+				<p>
+					(주)SEMA(이하 "회사")은 「개인정보 보호법」에 따라 이용자의 개인정보를 보호하고, 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 다음과 같은 개인정보처리방침을 수립·공개합니다.
+				</p>
+				<dl class="term_list mt10">
+					<dt>1. 개인정보의 수집 항목 및 방법</dt>
+					<dd>회사는 본 웹사이트를 운영함에 있어 개인정보를 직접적으로 수집하지 않으며, 회원가입, 로그인, 댓글 등의 기능도 제공하지 않습니다.</dd>
+					<dt>2. 개인정보의 수집 및 이용 목적</dt>
+					<dd>회사는 별도의 개인정보를 수집하지 않으며, 웹사이트 방문자는 자유롭게 콘텐츠를 열람할 수 있습니다.</dd>
+					<dt>3. 쿠키(Cookie)의 사용</dt>
+					<dd>회사는 웹사이트 이용자의 정보를 저장하고 수시로 불러오는 ‘쿠키(cookie)’를 사용하지 않습니다.</dd>
+					<dd>(※ 단, 웹브라우저 또는 브라우저 자체에서 자동 생성되는 기술적 세션 쿠키는 있을 수 있으나, 회사는 이를 별도로 저장하거나 분석하지 않습니다.)</dd>
+					<dt>4. 개인정보의 보유 및 이용 기간</dt>
+					<dd>회사는 개인정보를 수집하지 않으므로 별도의 보유·이용 기간이 존재하지 않습니다.</dd>
+					<dt>5. 개인정보의 제3자 제공 및 위탁</dt>
+					<dd>회사는 개인정보를 수집하지 않으며, 외부에 어떠한 정보도 제공하거나 위탁하지 않습니다.</dd>
+					<dt>6. 정보주체의 권리·의무 및 행사 방법</dt>
+					<dd>회사는 개인정보를 수집하지 않으므로, 열람, 정정, 삭제 요청 등의 권리 행사는 해당되지 않습니다.</dd>
+					<dt>7. 개인정보 보호책임자</dt>
+					<dd class="in1">- 성명 : ㅇㅇㅇ</dd>
+					<dd class="in1">- 직책 : ㅇㅇㅇ</dd>
+					<dd class="in1">- 회사명 : (주)SEMA</dd>
+					<dd class="in1">- 이메일 : ㅇㅇㅇ</dd>
+					<dt>8. 고지의 의무</dt>
+					<dd>본 개인정보처리방침은 2025년 0월 0일부터 적용됩니다.</dd>
+					<dd>법령이나 내부 방침의 변경이 있을 경우, 사전 공지를 통해 안내드릴 예정입니다.</dd>
+				</dl>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/jquery/latest/jquery.min.js"></script>
+<script type="text/javascript" src="/pei_review/assets/js/styles.js"></script>
+
+</body>
+
+</html>
+<!-- end document-->
