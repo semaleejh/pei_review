@@ -1182,6 +1182,37 @@ article {
 	padding-bottom: 20px;
 }
 
+.review_wrap .no_result {
+	padding: 30px 0;
+}
+.review_wrap .no_result h3 {
+	font-weight: 700;
+	color: #252525;
+	margin-bottom: 20px;
+}
+.review_wrap .no_result h3 > strong {
+	color: #0d6efd;
+	padding: 0 3px;
+}
+.review_wrap .no_result p {
+	font-size: 16px;
+}
+.review_wrap .no_result p > a {
+	color: #0d6efd;
+	text-decoration: underline;
+	padding: 0 5px;
+}
+.review_wrap .no_result ul {
+	margin-top: 20px;
+}
+.review_wrap .no_result ul > li {
+	line-height: 24px;
+}
+.review_wrap .no_result ul > li:before {
+	content: "-";
+	margin-right: 5px;
+}
+
 .pagination {
 	gap: 5px;
 }
